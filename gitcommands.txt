@@ -1,0 +1,50 @@
+git commands
+
+git init  - it will initialize / reinitialize the git repository
+
+git status - it will display the status of files or folder in git repository
+
+git add <filename> - it will add a file into staging  environment so that it can be commited
+
+git rm --cached <filename>  - it will remove the file from staging environment to the working environment.
+
+git restore <filename> - if the file is modified in the working directory and it is different from 
+staging environment it will restore it to the original file 
+
+git add . or git add * - it will move all the working directory files to staging
+
+git rm --cached * -r - it will move files from staging to working recusrsively (if there are files
+in subfolder they will also moved to working)
+
+git add -A - it will also move all files along with subfolder in staging 
+
+git rm --cached * -f -r <name>- it will forcefully move the file from staging to working 
+
+ git config --list - display all git configuration set parameters
+
+git commit -m "add text" - it will commit the files in staging to local repository i.e git repository
+
+git log - show the committed history
+
+ git config user.name " name" - it will set the user name for comiting the files
+
+ git config user.email " email" - it will set the user email for comiting the files
+
+git diff - it will show the difference between the git lates committed repository and the working directory file,
+in case they are not same
+
+git diff <commit_id> - it will show thee difference of files between latest commit version and the version you 
+want to compare
+
+get diff --stages - it will show the difference between latest commited version and the files in staging 
+environment
+
+git show - it will show the difference between latest and previous commit version
+
+git reset <commit_id> - it is soft reset it will reset the master branch to that given 
+commit version without any changes to the working directory file
+ 
+git reset <commit_id> --hard - it will reset the master branch to that given comit version, 
+it will also change the files as per the commited version file in the working directory
+
+git commmit 'add text'
